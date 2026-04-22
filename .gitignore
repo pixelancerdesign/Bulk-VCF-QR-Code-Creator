@@ -1,0 +1,21 @@
+# Swift build artifacts
+.build/
+
+# Distribution binaries (not source — too large for git)
+dist/
+
+# Xcode / SPM user-specific state
+.swiftpm/xcode/xcuserdata/
+*.xcuserstate
+xcuserdata/
+
+# macOS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Temporary files
+*.o
+*.d
+*.swp
+*~

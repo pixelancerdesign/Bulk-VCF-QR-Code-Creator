@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!--
+        App is NOT sandboxed — direct file system access is intentional.
+        These entitlements are here to enable Hardened Runtime (required for
+        Apple notarization when a Developer ID is obtained in the future).
+    -->
+
+    <!-- Allow JIT compilation (needed by some Swift runtime internals) -->
+    <key>com.apple.security.cs.allow-jit</key>
+    <false/>
+
+    <!-- Allow DYLD environment variables (not needed, kept false) -->
+    <key>com.apple.security.cs.allow-dyld-environment-variables</key>
+    <false/>
+
+    <!-- Allow unsigned executable memory (not needed) -->
+    <key>com.apple.security.cs.allow-unsigned-executable-memory</key>
+    <false/>
+</dict>
+</plist>
